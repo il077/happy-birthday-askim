@@ -1,0 +1,90 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #000;
+  font-family: 'Segoe UI', sans-serif;
+  overflow: hidden;
+  color: white;
+  text-align: center;
+}
+.container {
+  position: relative;
+  z-index: 2;
+}
+h1, h2 {
+  margin-top: 20px;
+}
+.cake {
+  width: 100px;
+  height: 100px;
+  background: pink;
+  margin: 30px auto;
+  border-radius: 10px;
+  position: relative;
+}
+.candles {
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+}
+.candles div {
+  width: 10px;
+  height: 30px;
+  background: white;
+  position: relative;
+}
+.flame {
+  width: 10px;
+  height: 10px;
+  background: orange;
+  border-radius: 50%;
+  position: absolute;
+  top: -10px;
+  left: 0;
+  animation: flicker 1s infinite;
+}
+@keyframes flicker {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.2); opacity: 0.8; }
+  100% { transform: scale(1); opacity: 1; }
+}
+.photo {
+  max-width: 80%;
+  border-radius: 20px;
+  margin-top: 20px;
+  box-shadow: 0 0 30px red;
+}
+.hidden {
+  display: none;
+}
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.gift {
+  font-size: 80px;
+  cursor: pointer;
+  margin-top: 30px;
+  animation: bounce 1s infinite;
+}
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+#note p {
+  font-size: 20px;
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 15px;
+  display: inline-block;
+  margin-top: 20px;
+  line-height: 1.5;
+}
